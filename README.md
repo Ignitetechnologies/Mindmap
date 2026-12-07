@@ -19,3 +19,7 @@ Hands-on training in **Penetration Testing, Red Teaming, and Cybersecurity.**
 
 
 ![image](https://github.com/Ignitetechnologies/Mindmap/blob/main/mind.jpg?raw=true)
+
+## Companion MCP Vulnerability Feeds
+
+- [CISA KEV and NVD CVE Vulnerability MCP](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Free MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records.
